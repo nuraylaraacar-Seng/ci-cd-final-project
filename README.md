@@ -21,7 +21,7 @@ Final project for IBM's *CI/CD Tools and Practices* course on Coursera.
 
 ## API
 
-[fill in: method, path, behavior. e.g. POST /counters/<name> creates, GET reads, PUT increments, DELETE removes. Include what happens on a duplicate create or a missing counter.]
+fill in: method, path, behavior. e.g. POST /counters/<name> creates, GET reads, PUT increments, DELETE removes. Include what happens on a duplicate create or a missing counter.
 
 ## Run it locally
 
