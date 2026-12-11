@@ -28,7 +28,7 @@ fill in: method, path, behavior. e.g. POST /counters/<name> creates, GET reads, 
 ```bash
 bash bin/setup.sh   # creates the virtualenv and installs dependencies
 exit                # open a new shell so the venv is active
-[the command you actually use to start the service]
+the command you actually use to start the service
 ```
 
 ## Run the checks
