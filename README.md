@@ -34,19 +34,19 @@ exit                # open a new shell so the venv is active
 ## Run the checks
 
 ```bash
-[the exact flake8 command from your workflow]
-[the exact test command from your workflow]
+the exact flake8 command from your workflow
+the exact test command from your workflow
 ```
 
 ## Pipeline
 
-**CI (GitHub Actions).** On every push and pull request to `main`: checkout, set up Python [version], install requirements, lint with flake8, run the tests. [Add the coverage number if you report it.]
+**CI (GitHub Actions).** On every push and pull request to `main`: checkout, set up Python [version], install requirements, lint with flake8, run the tests. Add the coverage number if you report it.]
 
-**CD (Tekton on OpenShift).** [List only the stages you actually built, in order. Typical set: cleanup → git-clone → flake8 → tests → image build → deploy.]
+**CD (Tekton on OpenShift).** [List only the stages you actually built, in order. Typical set: cleanup → git-clone → flake8 → tests → image build → deploy.
 
 ## What I'd tell someone doing the same course
 
-[2–3 real things that cost you time. Examples of the kind of thing that fits here: a version pin that broke a tool, a Tekton workspace or permission error, how you debugged a failing pipeline run. Use your own, they're the most useful part of the README.]
+2–3 real things that cost you time. Examples of the kind of thing that fits here: a version pin that broke a tool, a Tekton workspace or permission error, how you debugged a failing pipeline run. Use your own, they're the most useful part of the README.
 
 ## License
 
